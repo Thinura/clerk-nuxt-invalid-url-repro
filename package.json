@@ -1,0 +1,16 @@
+{
+  "name": "clerk-nuxt-invalid-url-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "start": "node .output/server/index.mjs"
+  },
+  "dependencies": {
+    "@clerk/nuxt": "3.1.33",
+    "nuxt": "4.2.0",
+    "vue": "3.5.22",
+    "vue-router": "4.6.3"
+  }
+}
